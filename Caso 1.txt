@@ -1,1 +1,2 @@
-Bienvenido a Git y Github
+Bienvenido a Git y GitHub
+verificando los cambios 
